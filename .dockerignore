@@ -1,0 +1,12 @@
+**/node_modules
+**/dist
+**/coverage
+**/*.tsbuildinfo
+.nx
+.git
+.env
+.env.*
+!.env.example
+**/playwright-report
+**/test-results
+apps/e2e/.auth

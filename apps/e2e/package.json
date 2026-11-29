@@ -1,0 +1,39 @@
+{
+  "name": "@shm/e2e",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "nx": {
+    "name": "e2e",
+    "tags": [
+      "scope:tooling",
+      "type:e2e"
+    ],
+    "targets": {
+      "e2e": {
+        "dependsOn": [
+          {
+            "projects": [
+              "api",
+              "worker",
+              "fixtures",
+              "web"
+            ],
+            "target": "build"
+          }
+        ]
+      }
+    }
+  },
+  "scripts": {
+    "e2e": "node --env-file-if-exists=../../.env prepare-e2e.ts && node --env-file-if-exists=../../.env node_modules/@playwright/test/cli.js test",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/pg": "8.23.1",
+    "pg": "8.23.1",
+    "ioredis": "6.1.0"
+  }
+}

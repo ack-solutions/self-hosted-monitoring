@@ -1,0 +1,38 @@
+{
+  "name": "@shm/monitoring",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "dist",
+    "!dist/**/*.tsbuildinfo"
+  ],
+  "nx": {
+    "name": "monitoring",
+    "tags": [
+      "scope:backend",
+      "type:feature"
+    ]
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b tsconfig.lib.json",
+    "typecheck": "tsc -p tsconfig.spec.json --noEmit",
+    "lint": "eslint .",
+    "test": "node --experimental-vm-modules ../../../node_modules/jest/bin/jest.js"
+  },
+  "dependencies": {
+    "@shm/database": "workspace:*",
+    "@shm/shared": "workspace:*",
+    "bullmq": "6.7.10",
+    "ioredis": "6.1.0",
+    "ipaddr.js": "2.5.0",
+    "typeorm": "1.1.3",
+    "undici": "8.14.0"
+  }
+}

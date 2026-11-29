@@ -1,0 +1,34 @@
+{
+  "name": "@shm/database",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "dist",
+    "!dist/**/*.tsbuildinfo"
+  ],
+  "nx": {
+    "name": "database",
+    "tags": [
+      "scope:backend",
+      "type:data"
+    ]
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b tsconfig.lib.json",
+    "typecheck": "tsc -b tsconfig.lib.json",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@shm/shared": "workspace:*",
+    "pg": "8.23.1",
+    "reflect-metadata": "0.2.2",
+    "typeorm": "1.1.3"
+  }
+}

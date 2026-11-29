@@ -1,0 +1,32 @@
+{
+  "name": "@shm/data-access",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "nx": {
+    "name": "data-access",
+    "tags": [
+      "scope:frontend",
+      "type:data-access"
+    ]
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@shm/shared": "workspace:*",
+    "@tanstack/react-query": "5.108.4",
+    "react": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "jsdom": "31.0.1",
+    "vitest": "5.1.2",
+    "vite": "8.4.0"
+  }
+}

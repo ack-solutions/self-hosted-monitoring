@@ -1,0 +1,47 @@
+{
+  "name": "self-hosted-monitoring",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=24.11.0 <25"
+  },
+  "scripts": {
+    "dev": "nx run-many -t dev -p api worker web fixtures --parallel=4 --output-style=stream",
+    "dev:web": "nx run web:dev",
+    "dev:api": "nx run api:dev",
+    "dev:worker": "nx run worker:dev",
+    "dev:fixtures": "nx run fixtures:dev",
+    "build": "nx run-many -t build",
+    "lint": "nx run-many -t lint",
+    "typecheck": "nx run-many -t typecheck",
+    "test": "nx run-many -t test --parallel=1",
+    "test:e2e": "nx run e2e:e2e",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:migrate": "nx run api:db-migrate",
+    "db:seed": "nx run api:db-seed",
+    "infra:up": "docker compose up -d --wait",
+    "infra:down": "docker compose down"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@nx/eslint-plugin": "24.1.0",
+    "@types/jest": "30.0.0",
+    "@types/node": "24.19.4",
+    "concurrently": "10.0.7",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-react-refresh": "0.5.8",
+    "globals": "17.14.0",
+    "jest": "30.5.2",
+    "nx": "24.1.0",
+    "prettier": "3.10.1",
+    "ts-jest": "29.4.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0"
+  }
+}

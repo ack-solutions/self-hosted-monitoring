@@ -1,0 +1,11 @@
+packages:
+  - apps/*
+  - libs/shared
+  - libs/backend/*
+  - libs/frontend/*
+
+allowBuilds:
+  nx: true
+  '@parcel/watcher': true
+  '@scarf/scarf': false
+  msgpackr-extract: false

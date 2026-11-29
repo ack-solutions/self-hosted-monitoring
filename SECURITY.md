@@ -1,0 +1,3 @@
+# Security
+
+This project is an MVP. The implemented controls and their tests are described in [docs/security.md](docs/security.md); review them and the known limitations before deploying. Report suspected vulnerabilities privately using GitHub private vulnerability reporting if enabled, or contact the repository maintainers privately. Do not open public issues containing exploit details, credentials or sensitive data. Provide affected version, impact and safe reproduction steps. Mandatory security controls must be implemented and tested before deployment. No intentionally weakened controls or deferred known critical vulnerabilities.

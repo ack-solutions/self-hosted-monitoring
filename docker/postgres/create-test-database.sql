@@ -1,0 +1,1 @@
+CREATE DATABASE shm_test OWNER shm;

@@ -1,0 +1,20 @@
+{
+  "name": "@shm/fixtures",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "nx": {
+    "name": "fixtures",
+    "tags": [
+      "scope:tooling",
+      "type:app"
+    ]
+  },
+  "scripts": {
+    "build": "tsc -b tsconfig.app.json",
+    "typecheck": "tsc -b tsconfig.app.json",
+    "lint": "eslint .",
+    "dev": "tsc -b tsconfig.app.json && node --env-file-if-exists=../../.env dist/main.js",
+    "start": "node dist/main.js"
+  }
+}
